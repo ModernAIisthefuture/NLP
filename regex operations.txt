@@ -1,0 +1,96 @@
+NLP REGEX PRACTICE TEXT
+
+Extract email addresses from a paragraph.
+Extract phone numbers in different formats.
+Find all dates such as 12/05/2026, 12-05-2026, etc.
+Extract URLs from text.
+Find words beginning with a specific prefix.
+Replace/remove punctuation using regex.
+Extract hashtags and @mentions from social-media text.
+Find repeated words such as "very very good".
+Extract currency/price values such as $500, ₹1,500, etc.
+Build a regex-based text-cleaning task and provide the expected output.
+
+Natural Language Processing (NLP) is an exciting field of Artificial Intelligence.
+For more information, contact our NLP team at support@example.com or
+training@example.co.uk. You can also reach Rahul at 9876543210,
+Amit at 987-654-3210, or the international support number +91-9123456789.
+
+The NLP workshop will be conducted on 12/05/2026.
+The next session is scheduled for 12-06-2026, and the final assessment
+will take place on 25.07.2026.
+
+Visit https://example.com/nlp for course information.
+You can also visit https://www.python.org for Python resources.
+Our online portal is available at http://learn-nlp.example.com.
+
+Automation, automatic systems, autonomous vehicles, and automated tools
+are becoming increasingly popular in modern NLP applications.
+
+I really love NLP!!! It is very very useful for students.
+The course is very very good and the examples are simple, simple and
+easy to understand.
+
+Follow our social-media updates at #NLP #ArtificialIntelligence
+#MachineLearning and contact @nlp_team or @python_student for updates.
+Thanks to @rahul and @amit for participating in the workshop.
+
+The basic course costs $500, while the advanced course costs $1,500.
+For Indian students, the registration fee is ₹500 and the premium
+package costs ₹1,500. Another special package is priced at $2,499.99.
+
+Hello!!! Welcome to the NLP course.
+This course includes tokenization, text-cleaning, regex-patterns,
+and information extraction. @NLP_TEAM says: "NLP is amazing!!!"
+
+Some raw text for cleaning:
+NLP is VERY!!! useful... for text-processing @2026.
+It contains extra spaces, punctuation marks, symbols $$$, and
+unwanted characters such as ### and @@@.
+
+Email examples:
+student123@gmail.com
+faculty.nlu@example.org
+contact_us@university.edu
+
+Phone examples:
+9123456789
+987-654-3210
++91-9876543210
++91 9123456789
+
+Date examples:
+01/09/2025
+15-08-2025
+30.12.2026
+
+URL examples:
+https://www.google.com
+https://www.example.org/nlp
+http://test.example.com/page
+
+Prefix examples:
+auto
+automatic
+automation
+automated
+autonomous
+autobiography
+manual
+language
+processing
+
+Repeated-word examples:
+very very good
+NLP NLP is interesting
+This is is a mistake
+good good results
+
+Final paragraph:
+Regular expressions are useful for NLP preprocessing, information
+extraction, text matching, validation, and rule-based systems.
+They can remove punctuation, normalize whitespace, extract useful
+information, and identify patterns in unstructured text.
+The NLP course costs ₹2,000 and starts on 10/10/2026.
+For questions, email help@example.com or visit https://example.com.
+#NLP #Regex @student
